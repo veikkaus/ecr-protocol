@@ -1,4 +1,4 @@
-import { toBuffer } from 'bwip-js'
+import { toBuffer } from 'bwip-js/node'
 import fs from 'fs'
 import { DateTime } from 'luxon'
 import { color } from '../colors'

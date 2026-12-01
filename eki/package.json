@@ -2,26 +2,32 @@
   "name": "veikkaus-eki-simulator",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
   "scripts": {
-    "test": "jest .",
+    "test": "vitest run",
     "start": "node --no-warnings=ExperimentalWarning --loader ts-node/esm ./eki-simulator.ts"
   },
   "bin": {
-    "eki": "./eki-simulator.mts"
+    "eki": "./eki-simulator.ts"
   },
   "dependencies": {
-    "@types/qrcode": "^1.5.5",
-    "@types/luxon": "3.4.2",
-    "commander": "12.1.0",
-    "serialport": "12.0.0",
-    "ts-node": "10.9.2",
-    "ts-jest":"29.2.5",
-    "luxon": "3.4.2",
+    "bwip-js": "4.11.4",
+    "commander": "15.0.0",
+    "luxon": "3.7.2",
     "qrcode": "1.5.4",
-    "bwip-js": "4.5.1",
-    "typescript":"5.6.3"
+    "serialport": "13.0.0",
+    "ts-node": "10.9.2",
+    "typescript": "6.0.3"
   },
   "devDependencies": {
-    "jest": "29.7.0"
+    "@types/luxon": "3.7.6",
+    "@types/node": "24.19.2",
+    "@types/qrcode": "1.5.6",
+    "vitest": "5.0.5"
+  },
+  "allowScripts": {
+    "@serialport/bindings-cpp@13.0.0": true
   }
 }

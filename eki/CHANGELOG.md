@@ -1,5 +1,12 @@
 # EKI v3 simulator Changelog
 
+## 3.0.1 (2026-12-01)
+
+### Maintenance
+
+* Updated Node.js to v24.22.3 and dependencies to versions without known vulnerabilities.
+* Replaced Jest with Vitest.
+
 ## 3.0.0 (2024-10-28)
 
 ### Features
