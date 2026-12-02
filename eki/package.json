@@ -6,11 +6,9 @@
     "node": ">=24.0.0"
   },
   "scripts": {
-    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run typecheck && vitest run",
     "start": "node --no-warnings=ExperimentalWarning --loader ts-node/esm ./eki-simulator.ts"
-  },
-  "bin": {
-    "eki": "./eki-simulator.ts"
   },
   "dependencies": {
     "bwip-js": "4.11.4",
