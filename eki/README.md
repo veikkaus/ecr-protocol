@@ -12,8 +12,8 @@ Test utility for Veikkaus Elite-S betting terminal’s transaction interface for
 
 ## Prerequisites
 
-* **Node.js:** [Version v20.17.0](https://nodejs.org/) (You can check your version with `node -v`)
-* **NPM:** [Version 10.8.2](https://www.npmjs.com/) (Usually installed with Node.js, check with `npm -v`)
+* **Node.js:** [Version v24.22.3](https://nodejs.org/) (You can check your version with `node -v`)
+* **NPM:** [Version 11](https://www.npmjs.com/) (Usually installed with Node.js, check with `npm -v`)
 
 ## Installation
 `npm install`

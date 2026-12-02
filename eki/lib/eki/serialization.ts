@@ -37,9 +37,9 @@ export function serializedGenericMessage(message: GenericMessage, staticData: bo
       const serialized = serialize(message, staticData, ticketId, messageIndex)
         if (barcode) {
           if (message.gameType === GameType.Raaputusarpa && message.recId === RecId.Sell) {
-            createBarcode(ticketId)
+            void createBarcode(ticketId)
           } else {
-            createQrCode(ticketId)
+            void createQrCode(ticketId)
           }
         }
       return serialized
